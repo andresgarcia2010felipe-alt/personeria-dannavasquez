@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Danna Vasquez #01</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:#FFF5F7;
+    color:#5A4E7C;
+}
+
+/* HEADER */
+header{
+    background: linear-gradient(135deg, #FFD6E0, #CDE7FF);
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:45px;
+    color:#7C5C9E;
+}
+
+header p{
+    font-size:18px;
+    margin-top:15px;
+}
+
+/* NAV */
+nav{
+    background:#F8C8DC;
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    padding:15px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#e967be;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#9E7BB5;
+}
+
+/* SECCIONES */
+section{
+    padding:70px 10%;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:30px;
+    color:#7C5C9E;
+}
+
+/* CARDS */
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#FFFFFF;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#7C5C9E;
+}
+
+/* BOTONES */
+.boton{
+    display:inline-block;
+    margin-top:20px;
+    padding:10px 25px;
+    background:#CDE7FF;
+    color:#5A4E7C;
+    border-radius:25px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.boton:hover{
+    background:#FFD6E0;
+}
+
+/* FOOTER */
+footer{
+    background:#F8C8DC;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🧸 Danna Vasquez #01 🧸</h1>
+    <p>El Cambio Empieza En Nosotros</p>
+     <h1><p></p></h1>
+</header>
+
+<nav>
+    <a href="#sobre">Sobre La Candidata</a>
+    <a href="#propuestas">Propuestas</a>
+    <a href="#valores">Valores</a>
+</nav>
+
+<section id="sobre">
+    <h2>Sobre La candidata</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+     Soy Danna Vásquez, me considero una estudiante comprometida con su institución y convencida de que los cambios reales comienzan desde la responsabilidad individual. Creo que un mejor colegio no depende únicamente de propuestas, sino del comportamiento, el respeto y el compromiso de cada estudiante.
+        Mi propósito principal es escuchar a los estudiantes y convertirme en su voz ante los directivos. Quiero ser una representante cercana, para mi, el diálogo es la base para lograr acuerdos y generar mejoras reales.
+     <p style="text-align:center; max-width:700px; margin:auto;">
+    Asimismo, considero fundamental trabajar de la mano con los directivos y la rectoría, entendiendo que son el respaldo necesario para que cada propuesta pueda hacerse realidad. Mi liderazgo se basa en el respeto, la comunicación y el trabajo conjunto, buscando siempre el beneficio de toda la comunidad educativa.
+    </p>
+    
+</section>
+
+<section id="propuestas">
+    <h2>Propuestas</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Propuestas de formación</h3>
+            <p>Crear actividades que fortalezcan la unión como grado y promuevan el respeto.</p>
+            <a href="propuesta1.html" class="boton">Ver más</a>
+        </div>
+
+        <div class="card">
+            <h3>Propuesta Ambiental Y Responsabilidad Social</h3>
+            <p>Recolectar algo que normalmente se desperdicia para generar vida, conciencia y sostenibilidad.</p>
+            <a href="propuesta2.html" class="boton">Ver más</a>
+        </div>
+
+        <div class="card">
+            <h3>Propuesta Cultural Y De Identidad</h3>
+            <p>Fortalecer el sentido de pertenencia y la identidad cultural a través de actividades que rescaten nuestras raíces.</p>
+            <a href="propuesta3.html" class="boton">Ver más</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="valores">
+    <h2>Valores</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Respeto</h3>
+            <p>Creemos que cada estudiante merece ser escuchado y valorado.</p>
+        </div>
+
+        <div class="card">
+            <h3>Empatía</h3>
+            <p>Entender y apoyar a los demás fortalece nuestra comunidad.</p>
+        </div>
+
+        <div class="card">
+            <h3>Compromiso</h3>
+            <p>Trabajaremos constantemente por el bienestar estudiantil.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    ©  Danna Vasquez- Campaña Personeria 2026 🧸
+</footer>
+
+</body>
+</html>
